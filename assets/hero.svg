@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="Andrés Iván, desarrollador de aplicaciones multiplataforma">
+<style>
+.g1{animation:g1 14s ease-in-out infinite}.g2{animation:g2 18s ease-in-out infinite}
+@keyframes g1{0%,100%{transform:translate(0,0)}50%{transform:translate(350px,85px)}}
+@keyframes g2{0%,100%{transform:translate(0,0)}50%{transform:translate(-300px,-68px)}}
+.beam{stroke-dasharray:14 86;animation:beam 7s linear infinite;animation-delay:0s}
+@keyframes beam{to{stroke-dashoffset:-100}}
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="c"><rect width="1000" height="340" rx="14"/></clipPath>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8b9cc7" stroke-opacity=".08"/></pattern>
+<radialGradient id="a"><stop offset="0" stop-color="#2f81f7" stop-opacity=".34"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></radialGradient>
+<radialGradient id="b"><stop offset="0" stop-color="#8957e5" stop-opacity=".28"/><stop offset="1" stop-color="#8957e5" stop-opacity="0"/></radialGradient>
+<linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+</defs>
+<g clip-path="url(#c)"><rect width="1000" height="340" fill="#0b0f17"/><rect width="1000" height="340" fill="url(#grid)"/>
+<circle class="g1" cx="200" cy="68" r="300" fill="url(#a)"/><circle class="g2" cx="850" cy="306" r="300" fill="url(#b)"/>
+<text x="56" y="122" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" fill="#f0f6fc" font-weight="700" letter-spacing="-1">Andrés Iván</text>
+<rect x="58" y="142" height="3" width="72" fill="url(#acc)"><animate attributeName="width" dur="6s" repeatCount="indefinite" values="72;260;72" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .2 1;.4 0 .2 1"/></rect>
+<text x="56" y="188" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" fill="#c9d1d9" >Desarrollador de aplicaciones</text>
+<text x="56" y="218" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" fill="#c9d1d9" >multiplataforma</text>
+<text x="56" y="266" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#8b949e" xml:space="preserve">Estudiante de DAM  ·  github.com/equispece</text>
+<rect x="548" y="40" width="404" height="260" rx="10" fill="#0d1320" fill-opacity=".92" stroke="#263047"/>
+<circle cx="568" cy="60" r="5" fill="#ff5f57"/><circle cx="586" cy="60" r="5" fill="#febc2e"/><circle cx="604" cy="60" r="5" fill="#28c840"/>
+<text x="750" y="64" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#8b949e" text-anchor="middle">Desarrollador.java</text>
+<path d="M548 78H952" stroke="#263047"/><clipPath id="l0"><rect x="606" y="89" height="24" width="235.20000000000002"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;235.20000000000002;235.20000000000002" keyTimes="0;0.029;0.068;1"/></rect></clipPath>
+<text x="583" y="106" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#48536b" text-anchor="end">1</text>
+<text x="606" y="106" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" textLength="235.20000000000002" lengthAdjust="spacingAndGlyphs" clip-path="url(#l0)" xml:space="preserve"><tspan fill="#ff7b72">public class </tspan><tspan fill="#ffa657">Desarrollador</tspan><tspan fill="#c9d1d9"> {</tspan></text><clipPath id="l1"><rect x="606" y="113" height="24" width="268.8"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;268.8;268.8" keyTimes="0;0.068;0.107;1"/></rect></clipPath>
+<text x="583" y="130" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#48536b" text-anchor="end">2</text>
+<text x="606" y="130" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" textLength="268.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#l1)" xml:space="preserve"><tspan fill="#ff7b72">  String </tspan><tspan fill="#c9d1d9">nombre = </tspan><tspan fill="#a5d6ff">"Andrés Iván"</tspan><tspan fill="#c9d1d9">;</tspan></text><clipPath id="l2"><rect x="606" y="137" height="24" width="302.40000000000003"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;302.40000000000003;302.40000000000003" keyTimes="0;0.107;0.146;1"/></rect></clipPath>
+<text x="583" y="154" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#48536b" text-anchor="end">3</text>
+<text x="606" y="154" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" textLength="302.40000000000003" lengthAdjust="spacingAndGlyphs" clip-path="url(#l2)" xml:space="preserve"><tspan fill="#ff7b72">  String </tspan><tspan fill="#c9d1d9">perfil = </tspan><tspan fill="#a5d6ff">"Multiplataforma"</tspan><tspan fill="#c9d1d9">;</tspan></text><clipPath id="l3"><rect x="606" y="161" height="24" width="168"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;168;168" keyTimes="0;0.146;0.186;1"/></rect></clipPath>
+<text x="583" y="178" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#48536b" text-anchor="end">4</text>
+<text x="606" y="178" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" textLength="168" lengthAdjust="spacingAndGlyphs" clip-path="url(#l3)" xml:space="preserve"><tspan fill="#ff7b72">  String</tspan><tspan fill="#c9d1d9">[] stack = {</tspan></text><clipPath id="l4"><rect x="606" y="185" height="24" width="176.4"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;176.4;176.4" keyTimes="0;0.186;0.225;1"/></rect></clipPath>
+<text x="583" y="202" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#48536b" text-anchor="end">5</text>
+<text x="606" y="202" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" textLength="176.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#l4)" xml:space="preserve"><tspan fill="#a5d6ff">    "Java"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Python"</tspan><tspan fill="#c9d1d9">,</tspan></text><clipPath id="l5"><rect x="606" y="209" height="24" width="226.8"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;226.8;226.8" keyTimes="0;0.225;0.264;1"/></rect></clipPath>
+<text x="583" y="226" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#48536b" text-anchor="end">6</text>
+<text x="606" y="226" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" textLength="226.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#l5)" xml:space="preserve"><tspan fill="#a5d6ff">    "TypeScript"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Next.js"</tspan></text><clipPath id="l6"><rect x="606" y="233" height="24" width="33.6"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;33.6;33.6" keyTimes="0;0.264;0.304;1"/></rect></clipPath>
+<text x="583" y="250" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#48536b" text-anchor="end">7</text>
+<text x="606" y="250" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" textLength="33.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#l6)" xml:space="preserve"><tspan fill="#c9d1d9">  };</tspan></text><clipPath id="l7"><rect x="606" y="257" height="24" width="8.4"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;8.4;8.4" keyTimes="0;0.304;0.343;1"/></rect></clipPath>
+<text x="583" y="274" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#48536b" text-anchor="end">8</text>
+<text x="606" y="274" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" textLength="8.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#l7)" xml:space="preserve"><tspan fill="#c9d1d9">}</tspan></text>
+<rect class="cur" x="618" y="262" width="8" height="15" fill="#58a6ff"/></g>
+<rect x="1" y="1" width="998" height="338" rx="13" fill="none" stroke="#263047" stroke-width="1.5"/>
+<rect class="beam" x="1" y="1" width="998" height="338" rx="13" fill="none" stroke="url(#acc)" stroke-width="2" pathLength="100"/>
+</svg>
